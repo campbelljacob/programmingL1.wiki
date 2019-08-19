@@ -11,6 +11,16 @@ d key - move right
 space bar - shoot 
 w key - shoot 
 
+i will need 
+
+A function for movement
+an array for movement 
+variables for position, speed, size etc
+color Rect variables for colors of things
+
+
+
+
 
 
 
