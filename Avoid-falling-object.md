@@ -5,18 +5,25 @@ how you win - win by reaching a certain amount of points
 how you loose - loose by getting hit
 
 right arrow key - move right
+
 left arrow key - move left
+
 a key - move left
+
 d key - move right
 
+
 I will need 
+
 
 
 Variables - playerXpos, playerYpos, playerSize(Const) playerXspeed, playerYspeed 
 
  
+
 functions -
 Mainloop 
+
 
 playerMove 
 
@@ -24,6 +31,7 @@ playerMove
 
 Then change playerXpos by playerXspeed 
  
+
 
 colorRect 
 
