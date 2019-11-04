@@ -8,9 +8,7 @@ right arrow key - move right
 
 left arrow key - move left
 
-a key - move left
 
-d key - move right
 
 
 I will need 
@@ -21,8 +19,17 @@ Variables - playerXpos, playerYpos, playerSize(Const) playerXspeed, playerYspeed
 
  
 
+
+
+
+
 functions -
 Mainloop 
+
+
+
+
+
 
 
 playerMove 
@@ -33,17 +40,31 @@ Then change playerXpos by playerXspeed
  
 
 
+
+
+
+
+
+
 colorRect 
 
 // draws rectangle gets x,y,w,h, color  
 
  
 
+
+
+
+
 Array  
 
 Enemies (old muliple objects for enemy info) 
 
  
+
+
+
+
 
 Events 
 
